@@ -1,0 +1,86 @@
+@use '../../../../assets/styles/_variables' as *;
+
+.infoService{
+  color: $neutral-dark-gray;
+
+  &__label{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 120%;
+  }
+
+  &__title{
+    margin-top: 18px;
+    margin-bottom: 0;
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 120%;
+    color: $brand-black;
+  }
+
+  &__subtitle{
+    margin-top: 16px;
+    margin-bottom: 0;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+  }
+
+  &__description{
+    margin-top: 16px;
+    margin-bottom: 0;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+  }
+
+  &__btn{
+    width: 150px;
+    height: 72px;
+    margin-top: 32px;
+    border: 1px solid $neutral-brown;
+    border-radius: 72px;
+    background: none;
+    color: $neutral-brown;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 150%;
+    cursor: pointer;
+    transition:
+            background-color 0.2s ease,
+            color 0.2s ease,
+            border-color 0.2s ease;
+
+    &:hover{
+      background: #F37021;
+      border: none;
+      color: $neutral-white;
+    }
+  }
+}
+
+@media (max-width: 768px){
+  .infoService{
+    &__label{
+      font-size: 18px;
+    }
+
+    &__title{
+      margin-top: 10px;
+      font-size: 28px;
+    }
+
+    &__subtitle, &__description{
+      margin-top: 12px;
+    }
+
+    &__btn{
+      height: 64px;
+    }
+  }
+}

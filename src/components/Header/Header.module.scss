@@ -1,0 +1,208 @@
+@use '../../assets/styles/_variables' as *;
+@use '../../assets/styles/_button' as *;
+
+.header{
+  position: sticky;
+  top: 0;
+  background: transparent;
+  z-index: 100;
+  display: flex;
+  gap: 15px;
+  padding-left: 43px;
+  padding-right: 43px;
+  background: $neutral-white;
+  justify-content: space-around;
+  align-items: center;
+  border-bottom-left-radius: 48px;
+  border-bottom-right-radius: 48px;
+
+  &__logoWrapper{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+  }
+
+  &__logo{
+    width: 51.1px;
+    height: 60px;
+  }
+
+  &__title{
+    margin-top: 3px;
+  }
+
+  &__nav{
+    display: flex;
+    gap: 15px;
+    margin-left: 10px;
+  }
+
+  &__navItemWrapper {
+    position: relative;
+  }
+
+  &__navItem{
+    font-family: "Manrope", sans-serif;
+    display: flex;
+    gap: 8px;
+    height: 27px;
+    align-items: center;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 150%;
+    color: $brand-black;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    &--active{
+      color: #F37021
+    }
+  }
+
+  &__dropdown {
+    position: absolute;
+    padding: 32px;
+    top: 65px;
+    left: -32px;
+    background: $neutral-cream;
+    border: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: max-content;
+    z-index: 100;
+  }
+
+  &__dropdownItem {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 150%;
+    color: $brand-black;
+  }
+
+  &__phoneBtnWrapper{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  &__phone{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 150%;
+    color: #F37021;
+  }
+
+  &__btn{
+    @extend .action;
+    width: 212px;
+    height: 72px;
+  }
+}
+
+@media (max-width: 768px){
+  .header{
+    width: 375px;
+    padding: 8px 16px;
+    justify-content: space-between;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+
+    &__logoWrapper{
+      gap: 14px;
+    }
+
+    &__logo{
+      width: 32.4px;
+      height: 37.3px;
+    }
+
+    &__title{
+      width: 109.89px;
+      height: 35.75px;
+    }
+
+    &__phoneBtnWrapper{
+      gap: 8px;
+    }
+
+    &__iconPhone, &__burger{
+      width: 41px;
+      height: 41px;
+      padding: 10px;
+      border-radius: 50%;
+    }
+
+    &__iconPhone{
+      border: 1px solid #F37021;
+    }
+
+    &__burger{
+      border: none;
+      background: #F37021;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    &__mobileMenu{
+      position: fixed;
+      padding: 34px 16px 24px 16px;
+      width: 100vw;
+      display: flex;
+      background: $neutral-white;
+      flex-direction: column;
+      justify-content: space-between;
+      z-index: 999;
+    }
+
+    &__btn{
+      max-width: 344px;
+      width: 100%;
+      height: 64px;
+    }
+
+    &__list{
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px
+    }
+
+    &__navItem{
+      padding: 0;
+      font-size: 24px;
+      gap: 8px;
+
+      &__link{
+        font-family: inherit;
+        font-weight: inherit;
+        padding: 0;
+        color: $brand-black;
+        background: none;
+        border: none;
+        font-size: inherit;
+        cursor: pointer;
+      }
+    }
+
+    &__submenu{
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+
+      &__viewAll{
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 150%;
+        text-decoration: underline;
+        text-decoration-style: solid;
+        text-decoration-thickness: 0%;
+        color: $neutral-brown;
+      }
+    }
+  }
+}

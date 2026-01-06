@@ -1,0 +1,18 @@
+@use './_variables' as *;
+
+.action{
+  background: #F37021;
+  border: none;
+  border-radius: 72px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  color: $neutral-white;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+
+  &:hover{
+    background: #F6F3EC;
+    color: $brand-black;
+  }
+}
